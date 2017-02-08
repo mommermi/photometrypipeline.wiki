@@ -1,5 +1,3 @@
-# Things To Do
-
 A roughly sorted list of things that are to be done in the future. Comments are welcome!
 
 ## Short-Term 
