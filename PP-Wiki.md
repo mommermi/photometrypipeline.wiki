@@ -1,1 +1,1 @@
-Welcome to the photometrypipeline wiki!
+now available here: a list of things to be done and a wishlist of new functionality.
