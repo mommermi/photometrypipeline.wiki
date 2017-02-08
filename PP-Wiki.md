@@ -1,1 +1,0 @@
-Now available: a list of things to be done and a wishlist for pipeline features. 
