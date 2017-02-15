@@ -11,5 +11,5 @@ A roughly sorted list of things that are to be done in the future. Comments are 
 
 ## Long-Term
 
-* clean-up code
+* clean-up code, make it ``PEP8`` compliant
 * put all functions in a class structure
